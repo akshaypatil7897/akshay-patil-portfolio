@@ -1863,3 +1863,27 @@
 
 }
 
+/* Mobile Welcome Page Scroll Fix */
+
+@media (max-width: 768px) {
+
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    height: auto;
+  }
+
+  body {
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
+  .welcome-screen {
+    min-height: 100dvh;
+    height: auto;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+}
