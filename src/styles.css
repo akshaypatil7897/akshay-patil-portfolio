@@ -1887,3 +1887,50 @@
   }
 
 }
+
+/* =====================================
+   MOBILE HORIZONTAL OVERFLOW FIX
+===================================== */
+
+@media (max-width: 800px) {
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  .app-shell {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  .welcome-screen {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+
+    overflow-x: clip;
+    overflow-y: visible;
+  }
+
+  .welcome-copy {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .hero-visual {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .developer-terminal {
+    max-width: 100%;
+  }
+
+}
